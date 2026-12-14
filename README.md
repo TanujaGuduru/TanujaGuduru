@@ -21,7 +21,7 @@ explaining the architecture and design trade-offs.
 
 **LLM / AI:** LangGraph · LangChain · RAG · hybrid search · embeddings · evals (LLM-as-judge) · guardrails · Groq · OpenAI · Claude · Ollama
 **Voice:** ElevenLabs · Whisper · Twilio · Web Speech API
-**Backend:** Python · FastAPI · Django · PostgreSQL · pgvector · ChromaDB · SQLite · Redis
+**Backend:** Python · FastAPI · Django · PostgreSQL · pgvector · ChromaDB · SQLite
 **Frontend:** React · TypeScript · Vite
 **DevOps:** Docker · GitHub Actions · AWS
 
@@ -32,4 +32,4 @@ explaining the architecture and design trade-offs.
 
 #### 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com · Hyderabad, India
+🌐 [Portfolio](https://tanujaguduru.github.io) · ✉️ lakshmitanuja2002@gmail.com · Hyderabad, India
